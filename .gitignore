@@ -1,0 +1,5 @@
+kit.tar.gz
+*-kit/
+RESEARCH.md
+output/
+__pycache__/
