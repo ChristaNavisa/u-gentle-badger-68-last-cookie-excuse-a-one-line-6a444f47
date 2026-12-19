@@ -6,6 +6,7 @@ LINE = 'The cookie whispered "eat me before the dog learns jars" at 11:58 — I 
 
 def main() -> None:
     assert 1 <= len(LINE) <= 120, len(LINE)
+    assert "http" not in LINE and LINE == LINE.strip()
     out_dir = "/output"
     try:
         os.makedirs(out_dir, exist_ok=True)
